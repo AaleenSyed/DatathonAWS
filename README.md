@@ -1,5 +1,7 @@
 # AlphaForge AI: PolyFinances Datathon 2026
 
+> Built by a team for the PolyFinances Datathon 2026. The AWS environment was temporary and has since been shut down, so the live version is no longer running.
+
 A self-explaining, agentic decision-support chatbot. You pick a fictional investor persona (Amira, Mateo or
 Robert) and ask a question in plain language, in English or Canadian French. The system recommends a sector
 group that fits that persona, checks the request against the persona's limits, and shows every number with its
